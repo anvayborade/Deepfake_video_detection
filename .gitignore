@@ -1,0 +1,12 @@
+deepfake_data/
+cache_faces/
+checkpoints/
+checkpoints_cnx_fft/
+checkpoints_cnx_fft_gated/
+checkpoints_cnx_fft_gated_v2/
+checkpoints_cnx_fft_pw/
+checkpoints_cnx_rgb_only_test/
+checkpoints_cnx_rgbonly/
+checkpoints_if_attn/
+splits/
+checkpoints_eff_fft/
